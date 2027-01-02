@@ -30,3 +30,8 @@ flick it or hold it
 Phones: monitor vol adjust
 
 SELECT: change target/function of control (layering)
+
+## Roadmap
+
+The roadmap lives in GitHub issues. The [task index](https://github.com/abuzucom/1a2n-sidekick/issues/1) shows
+which tasks can start now.
